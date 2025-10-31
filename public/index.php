@@ -12,6 +12,10 @@ $container = $containerBuilder->build();
 AppFactory::setContainer($container);
 $app = AppFactory::create();
 
-(require __DIR__ . '/../Interfaces/Http/Routes/api.php')($app);
+// Load middleware
+(require __DIR__ . '/../bootstrap/middleware.php')($app);
+
+// Load routes
+(require __DIR__ . '/../app/Interfaces/Http/Routes/api.php')($app);
 
 $app->run();

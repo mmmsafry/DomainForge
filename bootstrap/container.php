@@ -2,7 +2,7 @@
 
 use Psr\Container\ContainerInterface;
 use App\Infrastructure\Repository\UserRepositoryImpl;
-use App\Domain\Repository\UserRepository;
+use App\Domain\User\Repository\UserRepository;
 use App\Application\Handler\UserQueryHandler;
 
 return [

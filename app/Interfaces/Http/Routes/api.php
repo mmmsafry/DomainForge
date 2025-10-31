@@ -1,8 +1,14 @@
 <?php
 
 use Slim\App;
-use App\Interfaces\Http\Controllers\UserController;
+use Psr\Http\Message\ResponseInterface;
 
 return function (App $app) {
-    $app->get('/users/{id}', [UserController::class, 'getUser']);
+    $app->get('/', function ($request, $response) {
+        $response->getBody()->write(json_encode([
+            'message' => 'DomainForge is running ✅'
+        ]));
+
+        return $response->withHeader('Content-Type', 'application/json');
+    });
 };

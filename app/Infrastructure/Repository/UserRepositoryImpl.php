@@ -7,6 +7,12 @@ use App\Domain\User\Entity\User;
 
 final class UserRepositoryImpl implements UserRepository
 {
+    /**
+     * Find by id
+     *
+     * @param int $id
+     * @return User|null
+     */
     public function findById(int $id): ?User
     {
         // In real code, fetch from DB or external source

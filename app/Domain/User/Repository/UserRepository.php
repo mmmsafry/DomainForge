@@ -2,7 +2,7 @@
 
 namespace App\Domain\User\Repository;
 
-use App\Domain\Entity\User;
+use App\Domain\User\Entity\User;
 
 interface UserRepository
 {
